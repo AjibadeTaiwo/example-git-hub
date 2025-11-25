@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Your Cart-GEM&GLAMOUR LUXE</title>
+        <style>
+     body {
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+     }
+     h2,h3 {
+        color: navy;
+     }
+
+     .section{
+        background: white;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+     }
+
+     button, select {padding: 10px;
+    margin-top: 10px;}
+
+     .cartItems img {width: 60px;
+    height: auto;
+margin-right: 10px;}
+
+.cart-item {display:flex;
+align-items: center;
+justify-content: spac-between;
+margin-bottom: 10px;
+border-bottom: 1px solid #ddd;
+padding-bottom: 10px;}
+
+#deliveryForm {display: none;
+margin-top: 10px;}
+     
+     .total {
+        font-weight: bold;
+        margin-top: 20px;
+     }
+     payment-section {
+        background: #f0f0f0;
+        padding: 15px;
+        margin-top: 30px;
+        border-radius: 5px;
+     }
+     .whatsapp-button {
+        display: inline-block;
+        margin-top: 10px;
+        background-color: #25D366;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+     }
+        </style>
+    </head>
+    <body>
+opping Cart</h2>
+        <div id="cartItems"></div>
+        <p class="total">Total: &#8358;<span
+            id="total"></span></p>
+
+            <div class="payment-section">
+                <h3>Pay Via Bank Transfer(Opay)</h3>
+                <p><strong>Bank:</strong>Palmpay</p>
+                <p><strong>Account Name:</strong>Taiwo Precious Ajibade</p>
+                <p><strong>Account Number:</strong>8133484321</p>
+                <P>After Making Payment, Click Below to Send Proof Via WhatsApp.</P>
+
+                <a class="whatsapp-button"
+                href="https://wa.m
+        <h2>Your She/2348133484321?text=Hi%20I%20Just%20Made%20a%20Payment%20For%20Order%." target="_blank">
+            Send Proof On WhatsApp
+        </a>
+            </div>
+
+            <script>
+                let cart = [];
+                
+                JSON.parse(localStorage.getItem('cart')) || [];
+                const cartItemsDiv = 
+                document.getElementById("cartItems");
+                const totalSpan = 
+                document.getElementById('total');
+                let total = 0;
+
+                if (cart.length === 0) {
+                    cartItemDiv.innerHTML =
+                    "<p>Your Cart is Empty.</P>";
+                } else {
+                    cart.forEach(item => {
+                        cartItemsDiv.innerHTML +=
+                        <div class="cart-item">
+                            <p><strong>item.name</strong> - &#8358{item.price}</p>
+                            </div>;
+                            total += item.price;
+                        })
+                }
+
+                totalSpan.textContent = total;
+
+                //optionally clear cart after sending proof
+                //localStorage.removeItem('cart');
+            </script>
+    </body>
+</html>
+
+
+
+
+      const total = cart.reduce((sum, item) => sum + item.price, 0);
+      message
+
+      
+    const cartContainer = 
+     document.getElementById('cartItems');
+
+    const  totalAmount =
+     document.getElementById('totalAmount');
+
+    let cart = 
+    JSON.parse(localStorage.getItem('cart')) || [];
+
+    function displayCart() {
+      cartContainer.innerHTML = '';
+      let total = 0;
+      
+
+    if (cart.length === 0) {
+      cartContainer.innerHTML = 
+      '<p>Your cart is empty.</p>';
+      totalAmount.textContent = '0.00';
+      return;
+    }
+
+    
+    cart.forEach(item => {
+      const div = 
+       document.createElement('div');
+      div.className = 'cart-item';
+      div.innerHTML = `
+      <p><strong>item.name</strong></p>
+      <p>&#8358;
+        {item.price.toLocaleString()}</p>
+    
+
+        <!DOCTYPE html>
+<html>
+    <head>
+      <meta charset="UTF-8"/>
+      <meta charset="viewport"
+      content="width=device-width, initial-scale=1.0"/>
+        <title>Your Cart</title>
+        <style>
+            body {
+               font-family: 'poppins' sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: o;
+            color: navy;
+        }
+
+        .container {
+          max-width: 500px;
+          margin: 40px auto;
+          background-color: #f8faff;
+          border-radius: 10px;
+          box-shadow: 0 4ox 10px rgba(0,0,0,0.1);
+          padding: 30px;
+        }
+
+        h1, h2 {
+          text-align: center;
+          color: navy;
+          margin-bottom: 20px;
+        }
+
+        label {
+          display: block;
+          margin: 10px 0 5px;
+          font-weight: 600;
+        }
+
+        input {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ccc;
+          border-radius: 5px;
+          margin-bottom: 15px;
+          font-size: 14px;
+        }
+
+        .btn {
+          display: inline-blocks;
+          width: 100%;
+          background-color: navy;
+          color: #fff;
+          padding: 12px;
+          border: none;
+          border-radius: 5px;
+          font-size: 16px;
+          cursor: pointer;
+          text-align: center;
+          transition: 0.3s;
+          margin-top: 10px;
+        }
+
+        .btn:hover {
+          background-color: navy;
+        }  
+
+        .total {
+          font-size: 18px;
+          text-align: center;
+          font-weight: 700;
+          margin-top: 10px;
+          color: #001f3f;
+        }
+
+        .payment-info {
+          background-color: navy;
+          color: white;
+          padding: 15px;
+          border-radius: 8px;
+          margin-top: 25px;
+        }
+
+        .payment-info p {
+          margin: 5px 0;
+          font-size: 14px;
+        }
+
+        .footer {
+          text-align: center; 
+          margin-top: 25px;
+          font-size: 13px;
+          color: #555;
+
+        }
+            
+        </style>
+    </head>
+    <body>
+
+      <div class="container">
+        <h1>Your Cart</h1>
+
+<h2>Delivery Details</h2>
+  <form>
+    <label for="name">Full Name</label>
+<input type="text" id="name" placeholder="Enter Your Full Name" required><br>
+
+<label for="address">Delivery Address</label>
+<input type="text" id="address" placeholder="Enter Your Address" required><br>
+
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" placeholder="Enter Your Phone Number" required><br>
+<div class="total">Total: <span id="totalAmount">&#8358;</span></div>
+
+<button type="submit"
+class="btn">Place Order</button>
+</form>
+
+<div class="payment-info">
+  <h3>Payment Information</h3>
+  <p><strong>Bank:</strong>PALMPAY</p>
+  <p><strong>Account Name:</strong>Taiwo Precious Ajibade</p>
+  <p><strong>Account Number:</strong>8133484321</p>
+</div>
+
+<div id="cart-items"></div>
+<div id="total-price"></div>
+<button
+onclick="proceedToPay()">Proceed to Pay</button>
+<form
+onsubmit="sendToWhatsapp();
+return false;">
+<input type="text" id="name"
+placeholder="phoneNumber" required>
+<button
+type="submit">Submit</button>
+</form>
+
+<script>
+    const cartContainer = 
+     document.getElementById('cartItems');
+
+    const  totalAmount =
+     document.getElementById('totalAmount');
+
+    let cart = 
+    JSON.parse(localStorage.getItem('cart')) || [];
+
+    function displayCart() {
+      cartContainer.innerHTML = '';
+      let total = 0;
+      
+
+    if (cart.length === 0) {
+      cartContainer.innerHTML = 
+      '<p>Your cart is empty.</p>';
+      totalAmount.textContent = '0.00';
+      return;
+    }
+
+    
+    cart.forEach(item => {
+      const div = 
+       document.createElement('div');
+      div.className = 'cart-item';
+      div.innerHTML = `
+      <p><strong>item.name</strong></p>
+      <p>&#8358;
+        {item.price.toLocaleString()}</p>
+        `;
+        cartContainer.appendChild(div);
+        total += item.price;
+    });
+
+   totalAmount.textContent = 
+   total.toLocaleString();
+  }
+
+  displayCart();
+
+  
+ document.getElementById('orderForm').addEventListener('submit', functiom(e) {
+ e.preventDefault();
+
+ const name = 
+ document.getElementById('name').value.trim();
+ const address = 
+ document.getElementById('address').value.trim();
+ const phone = 
+ document.getElementById('phone').value.trim();
+}
+ 
+ if (cart.length === 0) { 
+      alert('Your Cart is Empty.');
+      return;
+    }
+
+    
+    let orderMessage = `New Order From Name
+    message += `Address: 
+    {address}%0A Phone:phone
+      message += ` Order Details:
+
+      cart.forEach(item =>
+        message+= `-{item.name}:
+        &#8358;item.price.toLocaleString()
+      );
+
+      const total = cart.reduce((sum, item) => sum + item.price, 0);
+      message
+      +={total.toLocaleString()}%0A%Thank You!;
+
+     const url = 'https://wa.me/2348133484321?text=Hi,My Name, My phone is {phone}';
+  window.open(url, '_blank');
+
+  localStorage.removeItem('cart');
+    });
+    </script>
+
+    </body>
+    </html>
+
